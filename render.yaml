@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: qfa-prime-equity-strategy-lab-v5
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
