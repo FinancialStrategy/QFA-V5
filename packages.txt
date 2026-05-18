@@ -1,2 +1,0 @@
-# System packages for Streamlit Cloud / Debian-based deploys
-# Kept minimal intentionally.
